@@ -1,0 +1,48 @@
+canonical_identifier: bkk:krp/KR6a0150/v1
+canonical_location: https://kanripo.org/bkk/KR6a0150/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 舍衛國王夢見十事經
+  identifiers:
+    alt_id:
+    - T02n0146
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T02/T02n0146.xml
+    old_id: T02n0146
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 明
+  label: 明
+  source_xml_id: wit3
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6a0150_000.yaml, hash: 'sha256:12a38dc2512588448b5b9a80a7c6dbb6de459d975f9a600f635d299f58219a25'}
+  - {seq: 1, filename: KR6a0150_001.yaml, hash: 'sha256:213761cab5a3cab71014eb0676f84aebc10301c426d4c81300a5caf88b0061de'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6a0150_001.markers.yaml, hash: 'sha256:363792226165f69abe58b3ab8b0df4c3536ea8ed87bda8d45cfa8db8b50a488b'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6a0150_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1832
+  label: 舍衛國王夢見十事經
+  type: juan
+  level: 1
+hash: sha256:6f5a6d4ef92f3c3905c448443ad48faf1075d65e3e7c1287fce76851a634a27c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
