@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6a0150/v1
 canonical_location: https://kanripo.org/bkk/KR6a0150/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 舍衛國王夢見十事經
   identifiers:
@@ -28,10 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6a0150_000.yaml, hash: 'sha256:12a38dc2512588448b5b9a80a7c6dbb6de459d975f9a600f635d299f58219a25'}
-  - {seq: 1, filename: KR6a0150_001.yaml, hash: 'sha256:ca9ef69ee3516a45afe16ac9a9a15c28e49cd877d454440fb75669f5ed38330a'}
+  - {seq: 1, filename: KR6a0150_001.yaml, hash: 'sha256:aad2a6486840f12cb8d0c04d5e9708fed7664c18ae46c2ba9ae96d4d54d8d428'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6a0150_000.markers.yaml, hash: 'sha256:0247ba45b0e549a7448c3f79c6f61375a970e0b931850f06695b1046292df50e'}
-  - {seq: 1, role: markers, filename: assets/KR6a0150_001.markers.yaml, hash: 'sha256:7300cafb54e91fd9c569a418ff4a828f37bbc9e721e2eceb2cdd73b002a1e026'}
+  - {seq: 1, role: markers, filename: assets/KR6a0150_001.markers.yaml, hash: 'sha256:ef022623a4e3cb287905c61e58d6fd114f7d879735e7cd0ec852e8a3a0978ab1'}
 table_of_contents:
 - ref:
     seq: 1
@@ -43,4 +43,7 @@ table_of_contents:
   label: 舍衛國王夢見十事經
   type: juan
   level: 1
-hash: sha256:76c6dc09c4611975a15b748f49187b13f20417f0e83b7dfec385ee92273b7d87
+hash: sha256:cfe55b4431b82c58eaacaeaee161d228f2c3aa06338f33d91f85a781ca056170
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
